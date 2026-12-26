@@ -121,7 +121,7 @@ APK hasil build ada di `build/app/outputs/flutter-apk/app-release.apk`.
 ## Unduhan dan Video
 
 - **APK Release:** [Unduh LoFo v1.0.0](https://github.com/Adityy-ui/uas-mobile-701240094-lofo/releases/tag/v1.0.0)
-- **Video Penjelasan:** menyusul, diunggah sebelum batas pengumpulan 21 Desember 2026
+- **Video Penjelasan:** [Tonton di YouTube](https://youtu.be/d1jH1FY8d9Q)
 
 ## Catatan Pemakaian AI
 
